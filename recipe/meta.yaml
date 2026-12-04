@@ -1,6 +1,6 @@
 {% set name = "brainglobe-napari-io" %}
 {% set version = "0.5.1" %}
-{% set python_min = "3.11" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
